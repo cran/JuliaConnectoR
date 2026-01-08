@@ -1,7 +1,7 @@
 Package: JuliaConnectoR
 Type: Package
 Title: A Functionally Oriented Interface for Integrating 'Julia' with R
-Version: 1.1.4
+Version: 1.1.5
 Maintainer: Stefan Lenz <stefan-m-lenz@web.de>
 Authors@R: c(person("Stefan", "Lenz", role = c("aut", "cre"),
                     email = "stefan-m-lenz@web.de",
@@ -20,13 +20,15 @@ Description: Allows to import functions and whole packages from 'Julia' in R.
 License: MIT + file LICENCE
 SystemRequirements: Julia >= 1.0
 Encoding: UTF-8
-RoxygenNote: 7.3.2
-Suggests: testthat (>= 2.1.0), future, parallel
+RoxygenNote: 7.3.3
+Suggests: testthat (>= 2.1.0), future, parallel, parallelly
 NeedsCompilation: no
-Packaged: 2024-10-08 13:05:09 UTC; Stefan Lenz
-Author: Stefan Lenz [aut, cre] (<https://orcid.org/0000-0001-9135-1743>),
-  Harald Binder [aut, ths] (<https://orcid.org/0000-0002-5666-8662>),
-  Angelo D'Ambrosio [ctb] (<https://orcid.org/0000-0002-2045-5155>),
-  June Choe [ctb] (<https://orcid.org/0000-0002-0701-921X>)
+Packaged: 2026-01-08 10:09:02 UTC; lenzstef
+Author: Stefan Lenz [aut, cre] (ORCID: <https://orcid.org/0000-0001-9135-1743>),
+  Harald Binder [aut, ths] (ORCID:
+    <https://orcid.org/0000-0002-5666-8662>),
+  Angelo D'Ambrosio [ctb] (ORCID:
+    <https://orcid.org/0000-0002-2045-5155>),
+  June Choe [ctb] (ORCID: <https://orcid.org/0000-0002-0701-921X>)
 Repository: CRAN
-Date/Publication: 2024-10-08 18:30:02 UTC
+Date/Publication: 2026-01-08 15:00:09 UTC
