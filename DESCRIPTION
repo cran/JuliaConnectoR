@@ -1,7 +1,7 @@
 Package: JuliaConnectoR
 Type: Package
 Title: A Functionally Oriented Interface for Integrating 'Julia' with R
-Version: 1.1.6
+Version: 1.1.7
 Maintainer: Stefan Lenz <stefan-m-lenz@web.de>
 Authors@R: c(person("Stefan", "Lenz", role = c("aut", "cre"),
                     email = "stefan-m-lenz@web.de",
@@ -13,7 +13,9 @@ Authors@R: c(person("Stefan", "Lenz", role = c("aut", "cre"),
              person("June", "Choe",
                     comment = c(ORCID = "0000-0002-0701-921X"), role = "ctb"),
              person("Bjarke Hautop", "Kristensen",
-                    comment = c(ORCID = "0009-0007-3733-1769"), role = "ctb"))
+                    comment = c(ORCID = "0009-0007-3733-1769"), role = "ctb"),
+             person("Kevin", "Ushey",
+                    comment = c(ORCID = "0000-0003-2880-7407"), role = "ctb"))
 Description: Allows to import functions and whole packages from 'Julia' in R.
     Imported 'Julia' functions can directly be called as R functions.
     Data structures can be translated between 'Julia' and R.
@@ -27,7 +29,7 @@ Encoding: UTF-8
 RoxygenNote: 7.3.3
 Suggests: testthat (>= 2.1.0), future, parallel, parallelly
 NeedsCompilation: no
-Packaged: 2026-08-28 15:41:44 UTC; lenzstef
+Packaged: 2026-11-26 13:42:23 UTC; lenzstef
 Author: Stefan Lenz [aut, cre] (ORCID: <https://orcid.org/0000-0001-9135-1743>),
   Harald Binder [aut, ths] (ORCID:
     <https://orcid.org/0000-0002-5666-8662>),
@@ -35,6 +37,7 @@ Author: Stefan Lenz [aut, cre] (ORCID: <https://orcid.org/0000-0001-9135-1743>),
     <https://orcid.org/0000-0002-2045-5155>),
   June Choe [ctb] (ORCID: <https://orcid.org/0000-0002-0701-921X>),
   Bjarke Hautop Kristensen [ctb] (ORCID:
-    <https://orcid.org/0009-0007-3733-1769>)
+    <https://orcid.org/0009-0007-3733-1769>),
+  Kevin Ushey [ctb] (ORCID: <https://orcid.org/0000-0003-2880-7407>)
 Repository: CRAN
-Date/Publication: 2026-08-31 19:31:10 UTC
+Date/Publication: 2026-11-26 15:50:02 UTC
